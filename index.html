@@ -1,0 +1,770 @@
+
+<!DOCTYPE html>
+<html lang="id" class="scroll-smooth">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="theme-color" content="#f7f9f4">
+
+    <title>PasarDesa — Digital Marketplace for Local Communities</title>
+    <meta name="description" content="PasarDesa adalah platform marketplace digital untuk membantu UMKM dan pedagang lokal mengembangkan bisnis serta menjangkau lebih banyak pelanggan.">
+
+    <script src="https://cdn.tailwindcss.com"></script>
+
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        market: {
+                            50: '#f7f9f4',
+                            100: '#eaf0df',
+                            200: '#d5e2c3',
+                            300: '#b4cb96',
+                            400: '#91af6b',
+                            500: '#70934d',
+                            600: '#57773b',
+                            700: '#435c31',
+                            800: '#354829',
+                            900: '#293a23',
+                        }
+                    },
+                    fontFamily: {
+                        sans: ['Inter', 'sans-serif'],
+                    }
+                }
+            }
+        }
+    </script>
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+</head>
+
+<body class="bg-market-50 text-market-900 font-sans">
+
+    <!-- NAVBAR -->
+    <header class="sticky top-0 z-50 bg-market-50/90 backdrop-blur-lg border-b border-market-200">
+        <nav class="max-w-7xl mx-auto px-6 h-16 flex items-center justify-between">
+
+            <a href="#" class="font-extrabold text-xl flex items-center gap-2">
+                <span class="text-2xl">🛒</span>
+                PASAR<span class="text-market-500">DESA</span>
+            </a>
+
+            <div class="hidden md:flex items-center gap-7 text-sm font-medium text-market-700">
+                <a href="#about" class="hover:text-market-500">Tentang</a>
+                <a href="#vision" class="hover:text-market-500">Visi</a>
+                <a href="#features" class="hover:text-market-500">Fitur</a>
+                <a href="#workflow" class="hover:text-market-500">Alur</a>
+                <a href="#technology" class="hover:text-market-500">Teknologi</a>
+                <a href="#roadmap" class="hover:text-market-500">Roadmap</a>
+            </div>
+
+            <a href="https://github.com/"
+               class="hidden md:inline-flex px-5 py-2.5 bg-market-800 text-white rounded-full text-sm font-semibold hover:bg-market-700 transition">
+                GitHub
+            </a>
+
+            <button id="menuButton" class="md:hidden text-2xl" aria-label="Buka menu">
+                ☰
+            </button>
+        </nav>
+
+        <div id="mobileMenu" class="hidden md:hidden px-6 pb-5 space-y-4 text-sm">
+            <a href="#about" class="block">Tentang</a>
+            <a href="#vision" class="block">Visi</a>
+            <a href="#features" class="block">Fitur</a>
+            <a href="#workflow" class="block">Alur</a>
+            <a href="#technology" class="block">Teknologi</a>
+            <a href="#roadmap" class="block">Roadmap</a>
+        </div>
+    </header>
+
+
+    <!-- HERO -->
+    <section class="max-w-7xl mx-auto px-6 py-24 md:py-36">
+
+        <div class="max-w-4xl mx-auto text-center">
+
+            <span class="inline-flex items-center gap-2 px-4 py-2 rounded-full bg-market-100 text-market-700 text-sm font-semibold">
+                🌱 Digital Marketplace for Local Communities
+            </span>
+
+            <h1 class="mt-8 text-5xl md:text-7xl font-extrabold tracking-tight leading-tight">
+                Dukung UMKM Lokal,
+                <span class="text-market-500">Bangun Ekonomi Desa.</span>
+            </h1>
+
+            <p class="mt-8 text-lg md:text-xl text-market-700 leading-relaxed max-w-3xl mx-auto">
+                PasarDesa adalah platform marketplace digital yang
+                menghubungkan pelanggan dengan pedagang dan UMKM lokal.
+                Membuat produk lokal lebih mudah ditemukan, dibeli,
+                dan dikembangkan.
+            </p>
+
+            <div class="mt-10 flex flex-col sm:flex-row justify-center gap-4">
+                <a href="#about"
+                   class="px-8 py-4 rounded-full bg-market-800 text-white font-semibold hover:bg-market-700 transition">
+                    Kenali PasarDesa
+                </a>
+
+                <a href="#features"
+                   class="px-8 py-4 rounded-full border border-market-300 font-semibold hover:bg-market-100 transition">
+                    Jelajahi Fitur
+                </a>
+            </div>
+
+            <p class="mt-12 text-sm text-market-600">
+                Empowering Local Businesses Through Technology.
+            </p>
+        </div>
+    </section>
+
+
+    <!-- ABOUT -->
+    <section id="about" class="bg-white py-24 border-y border-market-100">
+
+        <div class="max-w-6xl mx-auto px-6">
+
+            <div class="max-w-3xl">
+                <span class="text-sm font-bold uppercase tracking-widest text-market-500">
+                    About the Project
+                </span>
+
+                <h2 class="mt-4 text-3xl md:text-4xl font-extrabold">
+                    Mengenalkan potensi ekonomi lokal ke dunia digital.
+                </h2>
+
+                <p class="mt-6 text-market-700 leading-relaxed">
+                    Banyak UMKM dan pedagang lokal memiliki produk
+                    berkualitas, tetapi masih menghadapi keterbatasan
+                    dalam pemasaran, jangkauan pelanggan, dan pemanfaatan
+                    teknologi digital.
+                </p>
+
+                <p class="mt-4 text-market-700 leading-relaxed">
+                    PasarDesa dirancang sebagai marketplace yang
+                    mempertemukan penjual lokal dengan pelanggan
+                    dalam satu platform yang mudah digunakan.
+                </p>
+
+                <p class="mt-4 text-market-700 leading-relaxed">
+                    Melalui sistem multi-store, pengelolaan toko,
+                    pemesanan, dan dukungan pengiriman mandiri,
+                    PasarDesa bertujuan membantu ekosistem perdagangan
+                    lokal berkembang secara digital.
+                </p>
+            </div>
+
+            <div class="grid md:grid-cols-3 gap-6 mt-16">
+
+                <div class="p-7 rounded-2xl bg-market-50">
+                    <span class="text-3xl">🏪</span>
+                    <h3 class="mt-5 font-bold text-xl">UMKM Lokal</h3>
+                    <p class="mt-3 text-sm text-market-700 leading-relaxed">
+                        Membantu pedagang dan pelaku UMKM
+                        memasarkan produk secara online.
+                    </p>
+                </div>
+
+                <div class="p-7 rounded-2xl bg-market-50">
+                    <span class="text-3xl">📱</span>
+                    <h3 class="mt-5 font-bold text-xl">Digitalisasi</h3>
+                    <p class="mt-3 text-sm text-market-700 leading-relaxed">
+                        Menghadirkan pengalaman belanja digital
+                        yang mudah dan terintegrasi.
+                    </p>
+                </div>
+
+                <div class="p-7 rounded-2xl bg-market-50">
+                    <span class="text-3xl">🌱</span>
+                    <h3 class="mt-5 font-bold text-xl">Ekonomi Desa</h3>
+                    <p class="mt-3 text-sm text-market-700 leading-relaxed">
+                        Mendukung pertumbuhan ekonomi lokal
+                        melalui pemanfaatan teknologi.
+                    </p>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+
+    <!-- VISION -->
+    <section id="vision" class="py-24">
+
+        <div class="max-w-5xl mx-auto px-6 text-center">
+
+            <span class="text-sm font-bold uppercase tracking-widest text-market-500">
+                Our Vision
+            </span>
+
+            <h2 class="mt-5 text-3xl md:text-5xl font-extrabold leading-tight">
+                Membangun ekosistem perdagangan lokal
+                yang <span class="text-market-500">lebih terhubung.</span>
+            </h2>
+
+            <p class="mt-8 max-w-2xl mx-auto text-market-700 leading-relaxed">
+                Kami percaya setiap pelaku usaha lokal memiliki
+                kesempatan untuk berkembang. PasarDesa ingin menjadi
+                jembatan antara potensi lokal dan kebutuhan masyarakat.
+            </p>
+
+            <div class="mt-14 p-8 md:p-12 rounded-3xl bg-market-800 text-white">
+
+                <p class="text-2xl md:text-3xl font-bold leading-relaxed">
+                    "Produk lokal punya potensi besar.
+                    Saatnya memberikan ruang untuk berkembang."
+                </p>
+
+                <p class="mt-5 text-market-200 text-sm">
+                    — PasarDesa
+                </p>
+
+            </div>
+        </div>
+    </section>
+
+
+    <!-- FEATURES -->
+    <section id="features" class="bg-white py-24 border-y border-market-100">
+
+        <div class="max-w-6xl mx-auto px-6">
+
+            <div class="text-center max-w-2xl mx-auto">
+                <span class="text-sm font-bold uppercase tracking-widest text-market-500">
+                    Core Features
+                </span>
+
+                <h2 class="mt-4 text-3xl md:text-4xl font-extrabold">
+                    Fitur utama PasarDesa.
+                </h2>
+
+                <p class="mt-5 text-market-700">
+                    Fitur yang dirancang untuk membantu pelanggan,
+                    penjual, dan pengelola marketplace.
+                </p>
+            </div>
+
+            <div class="grid sm:grid-cols-2 lg:grid-cols-3 gap-6 mt-16">
+
+                <div class="p-7 border border-market-200 rounded-2xl hover:shadow-lg transition">
+                    <span class="text-3xl">🛍️</span>
+                    <h3 class="mt-5 text-xl font-bold">Product Discovery</h3>
+                    <p class="mt-3 text-sm text-market-700 leading-relaxed">
+                        Menjelajahi produk dari berbagai toko
+                        dan UMKM lokal.
+                    </p>
+                </div>
+
+                <div class="p-7 border border-market-200 rounded-2xl hover:shadow-lg transition">
+                    <span class="text-3xl">🏪</span>
+                    <h3 class="mt-5 text-xl font-bold">Multi-Store</h3>
+                    <p class="mt-3 text-sm text-market-700 leading-relaxed">
+                        Mendukung banyak toko dalam satu marketplace
+                        dengan pengelolaan masing-masing toko.
+                    </p>
+                </div>
+
+                <div class="p-7 border border-market-200 rounded-2xl hover:shadow-lg transition">
+                    <span class="text-3xl">🛒</span>
+                    <h3 class="mt-5 text-xl font-bold">Multi-Store Checkout</h3>
+                    <p class="mt-3 text-sm text-market-700 leading-relaxed">
+                        Memungkinkan pelanggan memesan produk
+                        dari beberapa toko dalam satu proses checkout.
+                    </p>
+                </div>
+
+                <div class="p-7 border border-market-200 rounded-2xl hover:shadow-lg transition">
+                    <span class="text-3xl">📦</span>
+                    <h3 class="mt-5 text-xl font-bold">Order Management</h3>
+                    <p class="mt-3 text-sm text-market-700 leading-relaxed">
+                        Mengelola pesanan, status transaksi,
+                        dan proses pemenuhan pesanan.
+                    </p>
+                </div>
+
+                <div class="p-7 border border-market-200 rounded-2xl hover:shadow-lg transition">
+                    <span class="text-3xl">🚚</span>
+                    <h3 class="mt-5 text-xl font-bold">Self Delivery</h3>
+                    <p class="mt-3 text-sm text-market-700 leading-relaxed">
+                        Mendukung pengiriman mandiri oleh penjual
+                        untuk menjangkau pelanggan.
+                    </p>
+                </div>
+
+                <div class="p-7 border border-market-200 rounded-2xl hover:shadow-lg transition">
+                    <span class="text-3xl">📍</span>
+                    <h3 class="mt-5 text-xl font-bold">Address Management</h3>
+                    <p class="mt-3 text-sm text-market-700 leading-relaxed">
+                        Pengelolaan alamat pelanggan untuk
+                        mendukung proses pemesanan dan pengiriman.
+                    </p>
+                </div>
+
+                <div class="p-7 border border-market-200 rounded-2xl hover:shadow-lg transition">
+                    <span class="text-3xl">👨‍🌾</span>
+                    <h3 class="mt-5 text-xl font-bold">Seller Management</h3>
+                    <p class="mt-3 text-sm text-market-700 leading-relaxed">
+                        Pengelolaan pendaftaran dan status
+                        persetujuan toko.
+                    </p>
+                </div>
+
+                <div class="p-7 border border-market-200 rounded-2xl hover:shadow-lg transition">
+                    <span class="text-3xl">👤</span>
+                    <h3 class="mt-5 text-xl font-bold">User Management</h3>
+                    <p class="mt-3 text-sm text-market-700 leading-relaxed">
+                        Pengelolaan akun dan informasi pengguna
+                        marketplace.
+                    </p>
+                </div>
+
+                <div class="p-7 border border-market-200 rounded-2xl hover:shadow-lg transition">
+                    <span class="text-3xl">📊</span>
+                    <h3 class="mt-5 text-xl font-bold">Store Dashboard</h3>
+                    <p class="mt-3 text-sm text-market-700 leading-relaxed">
+                        Area pengelolaan toko dan aktivitas
+                        penjualan bagi penjual.
+                    </p>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+
+    <!-- WORKFLOW -->
+    <section id="workflow" class="py-24">
+
+        <div class="max-w-6xl mx-auto px-6">
+
+            <div class="text-center max-w-2xl mx-auto">
+                <span class="text-sm font-bold uppercase tracking-widest text-market-500">
+                    How It Works
+                </span>
+
+                <h2 class="mt-4 text-3xl md:text-4xl font-extrabold">
+                    Bagaimana PasarDesa bekerja?
+                </h2>
+            </div>
+
+            <div class="grid sm:grid-cols-2 lg:grid-cols-4 gap-6 mt-16">
+
+                <div class="p-6 bg-white border border-market-200 rounded-2xl">
+                    <div class="w-12 h-12 rounded-xl bg-market-100 flex items-center justify-center text-2xl">
+                        🔎
+                    </div>
+                    <h3 class="mt-5 font-bold text-lg">Jelajahi</h3>
+                    <p class="mt-3 text-sm text-market-700 leading-relaxed">
+                        Pelanggan mencari dan menemukan
+                        produk dari berbagai toko.
+                    </p>
+                </div>
+
+                <div class="p-6 bg-white border border-market-200 rounded-2xl">
+                    <div class="w-12 h-12 rounded-xl bg-market-100 flex items-center justify-center text-2xl">
+                        🛒
+                    </div>
+                    <h3 class="mt-5 font-bold text-lg">Pesan</h3>
+                    <p class="mt-3 text-sm text-market-700 leading-relaxed">
+                        Pelanggan memilih produk dan
+                        melakukan checkout.
+                    </p>
+                </div>
+
+                <div class="p-6 bg-white border border-market-200 rounded-2xl">
+                    <div class="w-12 h-12 rounded-xl bg-market-100 flex items-center justify-center text-2xl">
+                        📦
+                    </div>
+                    <h3 class="mt-5 font-bold text-lg">Diproses</h3>
+                    <p class="mt-3 text-sm text-market-700 leading-relaxed">
+                        Penjual menerima dan memproses
+                        pesanan pelanggan.
+                    </p>
+                </div>
+
+                <div class="p-6 bg-white border border-market-200 rounded-2xl">
+                    <div class="w-12 h-12 rounded-xl bg-market-100 flex items-center justify-center text-2xl">
+                        🚚
+                    </div>
+                    <h3 class="mt-5 font-bold text-lg">Dikirim</h3>
+                    <p class="mt-3 text-sm text-market-700 leading-relaxed">
+                        Pesanan dikirim melalui mekanisme
+                        pengiriman yang tersedia.
+                    </p>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+
+    <!-- SELLER -->
+    <section class="bg-market-100 py-24">
+
+        <div class="max-w-6xl mx-auto px-6">
+
+            <div class="grid md:grid-cols-2 gap-12 items-center">
+
+                <div>
+                    <span class="text-sm font-bold uppercase tracking-widest text-market-600">
+                        Seller Ecosystem
+                    </span>
+
+                    <h2 class="mt-4 text-3xl md:text-4xl font-extrabold">
+                        Memberikan ruang bagi setiap pelaku usaha lokal.
+                    </h2>
+
+                    <p class="mt-6 text-market-700 leading-relaxed">
+                        PasarDesa menyediakan mekanisme pendaftaran
+                        dan pengelolaan penjual agar ekosistem
+                        marketplace dapat berjalan secara terstruktur.
+                    </p>
+
+                    <p class="mt-4 text-market-700 leading-relaxed">
+                        Setiap pendaftaran penjual dapat melalui
+                        proses pemeriksaan sebelum mendapatkan
+                        akses sebagai penjual aktif.
+                    </p>
+                </div>
+
+                <div class="bg-white rounded-3xl p-8 shadow-sm">
+
+                    <h3 class="font-bold text-xl mb-6">
+                        Seller Application Status
+                    </h3>
+
+                    <div class="space-y-5">
+
+                        <div class="flex items-center justify-between">
+                            <span class="text-sm font-medium">Pending</span>
+                            <span class="px-3 py-1 rounded-full bg-yellow-100 text-yellow-800 text-xs font-bold">
+                                Menunggu
+                            </span>
+                        </div>
+
+                        <div class="flex items-center justify-between">
+                            <span class="text-sm font-medium">Approved</span>
+                            <span class="px-3 py-1 rounded-full bg-green-100 text-green-800 text-xs font-bold">
+                                Disetujui
+                            </span>
+                        </div>
+
+                        <div class="flex items-center justify-between">
+                            <span class="text-sm font-medium">Rejected</span>
+                            <span class="px-3 py-1 rounded-full bg-red-100 text-red-800 text-xs font-bold">
+                                Ditolak
+                            </span>
+                        </div>
+
+                        <div class="flex items-center justify-between">
+                            <span class="text-sm font-medium">Suspended</span>
+                            <span class="px-3 py-1 rounded-full bg-gray-100 text-gray-800 text-xs font-bold">
+                                Ditangguhkan
+                            </span>
+                        </div>
+
+                    </div>
+
+                    <p class="mt-7 text-xs text-market-600">
+                        Ilustrasi status dalam sistem pengelolaan penjual.
+                    </p>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+
+    <!-- TECHNOLOGY -->
+    <section id="technology" class="py-24">
+
+        <div class="max-w-6xl mx-auto px-6">
+
+            <div class="text-center max-w-2xl mx-auto">
+                <span class="text-sm font-bold uppercase tracking-widest text-market-500">
+                    Technology Stack
+                </span>
+
+                <h2 class="mt-4 text-3xl md:text-4xl font-extrabold">
+                    Dibangun dengan teknologi modern.
+                </h2>
+
+                <p class="mt-5 text-market-700">
+                    Arsitektur aplikasi dirancang dengan pemisahan
+                    frontend, backend, dan database.
+                </p>
+            </div>
+
+            <div class="grid md:grid-cols-3 gap-6 mt-16">
+
+                <div class="p-8 rounded-2xl border border-market-200 bg-white">
+                    <span class="text-3xl">⚡</span>
+                    <h3 class="mt-5 text-xl font-bold">Backend</h3>
+                    <ul class="mt-5 space-y-3 text-sm text-market-700">
+                        <li>Go (Golang)</li>
+                        <li>Gin Framework</li>
+                        <li>GORM</li>
+                        <li>REST API</li>
+                    </ul>
+                </div>
+
+                <div class="p-8 rounded-2xl border border-market-200 bg-white">
+                    <span class="text-3xl">🎨</span>
+                    <h3 class="mt-5 text-xl font-bold">Frontend</h3>
+                    <ul class="mt-5 space-y-3 text-sm text-market-700">
+                        <li>React</li>
+                        <li>TypeScript</li>
+                        <li>Tailwind CSS</li>
+                        <li>Zustand</li>
+                        <li>TanStack Query</li>
+                    </ul>
+                </div>
+
+                <div class="p-8 rounded-2xl border border-market-200 bg-white">
+                    <span class="text-3xl">🗄️</span>
+                    <h3 class="mt-5 text-xl font-bold">Database</h3>
+                    <ul class="mt-5 space-y-3 text-sm text-market-700">
+                        <li>MySQL</li>
+                        <li>GORM ORM</li>
+                        <li>Relational Data Modeling</li>
+                    </ul>
+                </div>
+
+            </div>
+
+            <p class="mt-8 text-center text-xs text-market-600">
+                Teknologi yang direncanakan/digunakan dalam pengembangan proyek.
+            </p>
+
+        </div>
+    </section>
+
+
+    <!-- PRINCIPLES -->
+    <section class="bg-white py-24 border-y border-market-100">
+
+        <div class="max-w-6xl mx-auto px-6">
+
+            <div class="max-w-2xl">
+                <span class="text-sm font-bold uppercase tracking-widest text-market-500">
+                    Core Principles
+                </span>
+
+                <h2 class="mt-4 text-3xl md:text-4xl font-extrabold">
+                    Prinsip pengembangan PasarDesa.
+                </h2>
+            </div>
+
+            <div class="grid md:grid-cols-2 gap-6 mt-12">
+
+                <div class="p-7 rounded-2xl bg-market-50">
+                    <h3 class="font-bold text-xl">🌱 Local First</h3>
+                    <p class="mt-3 text-sm text-market-700 leading-relaxed">
+                        Mengutamakan pemberdayaan dan pengembangan
+                        pelaku usaha lokal.
+                    </p>
+                </div>
+
+                <div class="p-7 rounded-2xl bg-market-50">
+                    <h3 class="font-bold text-xl">🤝 Accessibility</h3>
+                    <p class="mt-3 text-sm text-market-700 leading-relaxed">
+                        Menghadirkan pengalaman digital yang mudah
+                        digunakan oleh berbagai kalangan.
+                    </p>
+                </div>
+
+                <div class="p-7 rounded-2xl bg-market-50">
+                    <h3 class="font-bold text-xl">🔒 Security</h3>
+                    <p class="mt-3 text-sm text-market-700 leading-relaxed">
+                        Memperhatikan keamanan akun, data,
+                        transaksi, dan pengelolaan akses.
+                    </p>
+                </div>
+
+                <div class="p-7 rounded-2xl bg-market-50">
+                    <h3 class="font-bold text-xl">📈 Scalability</h3>
+                    <p class="mt-3 text-sm text-market-700 leading-relaxed">
+                        Membangun fondasi sistem yang dapat
+                        dikembangkan seiring pertumbuhan pengguna.
+                    </p>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+
+    <!-- ROADMAP -->
+    <section id="roadmap" class="py-24">
+
+        <div class="max-w-5xl mx-auto px-6">
+
+            <div class="text-center">
+                <span class="text-sm font-bold uppercase tracking-widest text-market-500">
+                    Development Roadmap
+                </span>
+
+                <h2 class="mt-4 text-3xl md:text-4xl font-extrabold">
+                    Perjalanan pengembangan.
+                </h2>
+            </div>
+
+            <div class="mt-16 space-y-10">
+
+                <div class="flex gap-6">
+                    <div class="w-12 h-12 shrink-0 rounded-full bg-market-800 text-white flex items-center justify-center font-bold">
+                        01
+                    </div>
+                    <div>
+                        <h3 class="text-xl font-bold">Foundation & Planning</h3>
+                        <p class="mt-2 text-sm text-market-700">
+                            Menentukan kebutuhan sistem, arsitektur,
+                            dan rancangan fitur marketplace.
+                        </p>
+                    </div>
+                </div>
+
+                <div class="flex gap-6">
+                    <div class="w-12 h-12 shrink-0 rounded-full bg-market-200 text-market-900 flex items-center justify-center font-bold">
+                        02
+                    </div>
+                    <div>
+                        <h3 class="text-xl font-bold">Backend Development</h3>
+                        <p class="mt-2 text-sm text-market-700">
+                            Membangun API, autentikasi, pengelolaan pengguna,
+                            toko, produk, dan pesanan.
+                        </p>
+                    </div>
+                </div>
+
+                <div class="flex gap-6">
+                    <div class="w-12 h-12 shrink-0 rounded-full bg-market-200 text-market-900 flex items-center justify-center font-bold">
+                        03
+                    </div>
+                    <div>
+                        <h3 class="text-xl font-bold">Frontend Development</h3>
+                        <p class="mt-2 text-sm text-market-700">
+                            Membangun pengalaman belanja pelanggan
+                            dan dashboard pengelolaan penjual.
+                        </p>
+                    </div>
+                </div>
+
+                <div class="flex gap-6">
+                    <div class="w-12 h-12 shrink-0 rounded-full bg-market-200 text-market-900 flex items-center justify-center font-bold">
+                        04
+                    </div>
+                    <div>
+                        <h3 class="text-xl font-bold">Integration & Testing</h3>
+                        <p class="mt-2 text-sm text-market-700">
+                            Integrasi frontend dan backend,
+                            pengujian alur pemesanan dan keamanan.
+                        </p>
+                    </div>
+                </div>
+
+                <div class="flex gap-6">
+                    <div class="w-12 h-12 shrink-0 rounded-full bg-market-200 text-market-900 flex items-center justify-center font-bold">
+                        05
+                    </div>
+                    <div>
+                        <h3 class="text-xl font-bold">Deployment & Improvement</h3>
+                        <p class="mt-2 text-sm text-market-700">
+                            Deployment aplikasi, evaluasi pengguna,
+                            dan pengembangan fitur berikutnya.
+                        </p>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+
+    <!-- CTA -->
+    <section class="px-6 pb-24">
+
+        <div class="max-w-6xl mx-auto rounded-3xl bg-market-800 text-white px-8 py-16 md:p-20 text-center">
+
+            <span class="text-4xl">🌱</span>
+
+            <h2 class="mt-6 text-3xl md:text-5xl font-extrabold">
+                Dukung produk lokal.
+                Bangun ekonomi bersama.
+            </h2>
+
+            <p class="mt-6 max-w-xl mx-auto text-market-200 leading-relaxed">
+                Setiap produk lokal punya cerita.
+                Setiap transaksi bisa menjadi bagian dari
+                pertumbuhan ekonomi masyarakat.
+            </p>
+
+            <a href="#about"
+               class="inline-flex mt-10 px-8 py-4 bg-market-50 text-market-900 rounded-full font-bold hover:bg-white transition">
+                Kenali PasarDesa
+            </a>
+
+        </div>
+    </section>
+
+
+    <!-- FOOTER -->
+    <footer class="border-t border-market-200">
+
+        <div class="max-w-7xl mx-auto px-6 py-10">
+
+            <div class="flex flex-col md:flex-row justify-between gap-8">
+
+                <div>
+                    <h3 class="font-extrabold text-xl">
+                        🛒 PASARDESA
+                    </h3>
+
+                    <p class="mt-3 text-sm text-market-700 max-w-sm">
+                        Menghubungkan potensi lokal dengan
+                        kesempatan digital.
+                    </p>
+                </div>
+
+                <div class="text-sm text-market-700">
+                    <p class="font-bold text-market-900 mb-3">Documentation</p>
+                    <a href="#about" class="block mb-2 hover:text-market-500">About</a>
+                    <a href="#features" class="block mb-2 hover:text-market-500">Features</a>
+                    <a href="#technology" class="block hover:text-market-500">Technology</a>
+                </div>
+
+            </div>
+
+            <div class="mt-10 pt-6 border-t border-market-200 flex flex-col sm:flex-row justify-between gap-3 text-xs text-market-600">
+                <p>© <span id="year"></span> PasarDesa. All rights reserved.</p>
+                <p>Built for local communities. 🌱</p>
+            </div>
+
+        </div>
+    </footer>
+
+
+    <script>
+        const menuButton = document.getElementById('menuButton');
+        const mobileMenu = document.getElementById('mobileMenu');
+
+        menuButton.addEventListener('click', () => {
+            mobileMenu.classList.toggle('hidden');
+        });
+
+        mobileMenu.querySelectorAll('a').forEach(link => {
+            link.addEventListener('click', () => {
+                mobileMenu.classList.add('hidden');
+            });
+        });
+
+        document.getElementById('year').textContent =
+            new Date().getFullYear();
+    </script>
+
+</body>
+</html>
